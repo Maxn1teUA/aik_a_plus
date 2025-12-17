@@ -1,0 +1,204 @@
+/* Створити селектор кнопки з округлими краями, задати фоновий градієнт */
+.button {
+  border-radius: 5px; /* Округліть кути кнопки на 5 пікселів */
+  background: var(
+    --Gradient,
+    linear-gradient(90deg, #2563eb 0.36%, #d946ef 201.02%)
+  ); /* Задайте фоновий градієнт для кнопки */
+  border: none; /* Видаліть межі кнопки */
+}
+
+.button a {
+  text-decoration: none;
+  color: #f9fafb;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.button a:hover {
+  color: #cacaca;
+}
+
+/* Стилізувати фонове зображення та шрифт для сторінки */
+body {
+  background: url(../img/global__bg.png); /* Задайте фонове зображення для сторінки */
+  background-repeat: no-repeat; /* Забороніть повторення фонового зображення */
+  background-size: cover; /* Задайте розмір фонового зображення на всю ширину та висоту екрана */
+  background-position: center center; /* Задайте положення фонового зображення по центру сторінки */
+  font-family: "DM Sans"; /* Задайте шрифт для всього тексту на сторінці */
+}
+
+.container {
+  width: 1158px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: 0 auto;
+  outline: 2px solid red;
+}
+
+.solution-container {
+  /* Зробіть, щоб елементи в цьому контейнері виглядали поруч */
+}
+
+.start-inner {
+}
+
+.start-title {
+  /* Задайте градієнтний фон для тексту заголовка */
+  /* Зробіть фоновий градієнт видимим тільки в межах тексту */
+  /* Зробіть колір тексту прозорим для використання градієнту */
+  /* Додайте тінь для створення об'ємного ефекту */
+  /* Розмір шрифту 58px */
+  /* Товщина шрифту 700 */
+  /* Висота рядка тексту 84px */
+  /* Відстань між символами 1.16px */
+  /* Відстань від нижнього краю 32px */
+}
+
+.start-article {
+  /* Колір тексту параграфа білого */
+  /* Тінь тексту для створення об'ємного ефекту */
+  /* Розмір шрифту 15px */
+  /* Товщина шрифту 500 */
+  /* Висота рядка тексту 30px */
+  /* Відстань від нижнього краю 32px */
+}
+
+.start-buttons {
+  /* Зробіть кнопки на блоку "start-buttons" вигнутими поруч */
+}
+
+.start-button {
+  /* Встановіть відступи всередині кнопки 12 px та 24px */
+  /* Відступ справа від кнопки 32px */
+}
+
+.start-button-video {
+  /* Зробіть кнопку для відео вигнутою в ряд */
+  /* Вирівняйте елементи по вертикалі по центру */
+  /* Видаліть фон кнопки */
+  /* Колір тексту кнопки білий */
+  /* Видаліть межі кнопки */
+}
+
+.start-button-video span {
+  /* Відступ зліва на 10 від тексту кнопки */
+  /* Розмір шрифту 16px*/
+  /* Товщина шрифту 500*/
+  /* Звичайна висота рядка тексту */
+}
+
+/*_____________________________________________________________________________________________________________________________________________
+/                                                                                                                                             /
+/                                                     ТУТ БУДЕ ЗАВДАННЯ ГОТОВЕ                                                                /
+/_____________________________________________________________________________________________________________________________________________/*/
+
+.button {
+  border-radius: 5px; /
+  background: var(
+    --Gradient,
+    linear-gradient(90deg, #2563eb 0.36%, #d946ef 201.02%)
+  ); 
+  border: none; 
+}
+
+.button a {
+  text-decoration: none;
+  color: #f9fafb;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.button a:hover {
+  color: #cacaca;
+}
+
+body {
+  background: url(../img/global__bg.png); 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  background-position: center center; 
+  font-family: "DM Sans"; 
+}
+
+.container {
+  width: 1158px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: 0 auto;
+  outline: 2px solid red;
+}
+
+.solution-container {
+  /* Зробіть, щоб елементи в цьому контейнері виглядали поруч */
+}
+
+.start-inner {
+}
+
+.start-title {
+  .start-title {
+    color: white;
+  }
+  .text {
+    background-color: white;
+    color: white;
+  }
+  .text {
+    color: white;
+  }
+  text-shadow: none;
+  .text {
+    font-size: 58px;
+  }
+  font-weight: 700;
+  height: 84px;
+  letter-spacing: 1.16px;
+  padding-bottom: 32px;
+}
+
+.start-article {
+  .text {
+    color: white
+  }
+  text-shadow: none;
+  .text {
+    font-size: 15px;
+  }
+  font-weight: 500;
+  content: 30px;
+  padding-bottom: 32px;
+}
+
+.start-buttons {
+  /* Зробіть кнопки на блоку "start-buttons" вигнутими поруч */
+}
+
+.start-button {
+  padding-right: 12px 24px;
+  margin-right: 32px;
+}
+
+.start-button-video {
+  /* Зробіть кнопку для відео вигнутою в ряд */
+  width: auto;
+  .button {
+    background-color: none;
+    color: none;
+  }
+  .text {
+    color: white;
+  }
+  margin: none;
+}
+
+.start-button-video span {
+  margin-left: 10px;
+  .text {
+    front-size: 20px;
+  }
+  font-weight: 500;
+  height: auto;
+}
